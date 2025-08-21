@@ -1,0 +1,15 @@
+[project]
+name = "pyven-framework"
+version = "0.1.0"
+description = "A minimal web framework"
+authors = [{ name = "LESLIE CHEGHE NJUH", email = "null" }]
+readme = "README.md"
+requires-python = ">=3.7"
+license = {text = "MIT"}
+
+[project.scripts]
+pyven = "pyven.cli:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
